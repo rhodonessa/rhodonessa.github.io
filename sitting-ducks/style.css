@@ -1,0 +1,11 @@
+:root { --dusk: #2b3242; --cream: #f2ead8; --yolk: #e8b13f; --faint: #969ba5; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: var(--dusk); color: var(--cream); font: 17px/1.65 "Avenir Next", Futura, system-ui, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 64px 24px 96px; }
+h1 { font-weight: 700; font-size: 34px; margin-bottom: 6px; }
+.sub { color: var(--faint); margin-bottom: 40px; }
+h2 { font-weight: 600; font-size: 20px; color: var(--yolk); margin: 36px 0 10px; }
+p, li { margin-bottom: 12px; }
+ul { padding-left: 22px; }
+a { color: var(--yolk); }
+footer { margin-top: 56px; color: var(--faint); font-size: 14px; }
